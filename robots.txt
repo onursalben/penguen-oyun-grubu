@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onursalben.github.io/penguen-oyun-grubu/sitemap.xml

@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penguen Gelişimsel Oyun Grubu | Kahramanmaraş 12-60 Ay Oyun Grubu</title>
+<meta name="description" content="Kahramanmaraş Onikişubat'ta 12 ile 60 ay arası çocuklar için ebeveyn katılımlı gelişimsel oyun grubu. 75 dakikalık oturumlar, en fazla 6 çocuk, çocuk gelişimi uzmanı eşliğinde. Bilgi ve ön kayıt: 0505 803 22 13">
+<meta name="theme-color" content="#FFF8EC">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Penguen Gelişimsel Oyun Grubu · Kahramanmaraş">
+<meta property="og:description" content="12 ile 60 ay arası çocuklar için ebeveyn katılımlı oyun grubu. Her oturumda en fazla 6 çocuk, uzman eşliğinde oyun, masa başı etkinlik ve hikâye saati.">
+<meta property="og:image" content="https://onursalben.github.io/penguen-oyun-grubu/img/oyun-odasi.jpg">
+<meta property="og:url" content="https://onursalben.github.io/penguen-oyun-grubu/">
+<link rel="canonical" href="https://onursalben.github.io/penguen-oyun-grubu/">
+<link rel="icon" type="image/png" href="img/logo-isaret.png">
+<link rel="apple-touch-icon" href="img/logo-isaret.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ChildCare",
+  "name": "Penguen Gelişimsel Oyun Grubu",
+  "description": "12 ile 60 ay arası çocuklar için ebeveyn katılımlı gelişimsel oyun grubu.",
+  "telephone": "+905058032213",
+  "image": "https://onursalben.github.io/penguen-oyun-grubu/img/oyun-odasi.jpg",
+  "url": "https://onursalben.github.io/penguen-oyun-grubu/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Cumhuriyet Mah. 14059. Sk. No: 3B",
+    "addressLocality": "Onikişubat",
+    "addressRegion": "Kahramanmaraş",
+    "postalCode": "46050",
+    "addressCountry": "TR"
+  },
+  "sameAs": ["https://www.instagram.com/penguengelisimseloyun/"]
+}
+</script>
+<style>
+:root{
+  --krem:#FFF8EC; --kar:#FFFFFF; --buz:#E3F4FD;
+  --murekkep:#1C2B4B; --metin:#3E4A63; --soluk:#6B7590;
+  --gunes:#FFC23D; --turuncu:#FF8A3D; --mercan:#FF6F61;
+  --nane:#2EC4A0; --gok:#3BA9E8; --lila:#9A86F0; --pembe:#FF8FB8;
+  --golge:0 2px 0 rgba(28,43,75,.06), 0 12px 32px rgba(28,43,75,.08);
+  --egri:cubic-bezier(.22,1,.36,1);
+  --r-xl:24px; --r-lg:16px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--krem);color:var(--metin);font-family:Nunito,system-ui,sans-serif;font-size:16px;line-height:24px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Baloo 2",Nunito,sans-serif;color:var(--murekkep);font-weight:700;text-wrap:balance}
+p{text-wrap:pretty}
+.atla{position:absolute;left:-999px;top:8px;background:var(--murekkep);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.atla:focus{left:8px}
+:focus-visible{outline:3px solid var(--gok);outline-offset:3px;border-radius:8px}
+.kap{width:min(1160px,100% - 32px);margin-inline:auto}
+section{position:relative;padding:96px 0}
+.etiket{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;line-height:20px;padding:4px 12px;border-radius:999px;background:var(--kar);color:var(--murekkep);box-shadow:0 0 0 2px var(--murekkep) inset}
+.etiket i{font-size:16px}
+.bas{max-width:680px}
+.bas h2{font-size:48px;line-height:52px;margin:16px 0 12px}
+.bas p{font-size:18px;line-height:28px}
+.ortala{text-align:center;margin-inline:auto}
+
+/* düğmeler */
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:16px;line-height:24px;padding:12px 24px;border-radius:999px;text-decoration:none;border:2px solid var(--murekkep);transition:transform .3s var(--egri),box-shadow .3s var(--egri),background .3s var(--egri);box-shadow:0 4px 0 var(--murekkep);cursor:pointer}
+.dugme i{font-size:20px}
+.dugme:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--murekkep)}
+.dugme:active{transform:translateY(3px);box-shadow:0 1px 0 var(--murekkep)}
+.d-ana{background:var(--turuncu);color:#fff}
+.d-ikinci{background:var(--kar);color:var(--murekkep)}
+.d-yesil{background:var(--nane);color:#fff}
+
+/* üst menü */
+.ust{position:fixed;top:12px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+.menu{pointer-events:auto;display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:2px solid var(--murekkep);border-radius:999px;padding:8px 8px 8px 16px;box-shadow:0 4px 0 var(--murekkep);width:min(1160px,100%)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}
+.logo img{width:46px;height:42px;object-fit:contain}
+.tabela{margin-top:32px;background:#fff;border:3px solid var(--murekkep);border-radius:var(--r-lg);padding:12px;display:flex;align-items:center;gap:16px;box-shadow:0 4px 0 var(--murekkep);max-width:420px}
+.tabela img{width:160px;height:auto;flex-shrink:0}
+.tabela span{font-weight:700;color:var(--murekkep);font-size:14px;line-height:20px}
+footer .alt-logo{width:220px;height:auto;margin:0 auto 16px}
+.logo b{font-family:"Baloo 2";font-size:20px;line-height:20px;color:var(--murekkep)}
+.logo small{display:block;font-size:12px;line-height:14px;font-weight:600;color:var(--soluk)}
+.menu nav{display:flex;gap:4px;margin-left:auto}
+.menu nav a{text-decoration:none;font-weight:700;font-size:14px;line-height:20px;padding:8px 12px;border-radius:999px;transition:background .3s var(--egri)}
+.menu nav a:hover,.menu nav a.aktif{background:var(--buz)}
+.menu .dugme{padding:8px 16px;font-size:14px;line-height:20px;box-shadow:none}
+.menu .dugme:hover{box-shadow:none}
+.mb{display:none;margin-left:auto;width:44px;height:44px;border-radius:999px;border:2px solid var(--murekkep);background:var(--gunes);cursor:pointer;position:relative}
+.mb span{position:absolute;left:11px;right:11px;height:3px;border-radius:3px;background:var(--murekkep);transition:transform .5s var(--egri),opacity .3s var(--egri)}
+.mb span:nth-child(1){top:13px}.mb span:nth-child(2){top:19px}.mb span:nth-child(3){top:25px}
+.acik .mb span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.acik .mb span:nth-child(2){opacity:0}
+.acik .mb span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:40;background:rgba(255,248,236,.96);backdrop-filter:blur(20px);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:96px 24px 32px;opacity:0;pointer-events:none;transition:opacity .4s var(--egri)}
+.panel a{font-family:"Baloo 2";font-size:30px;line-height:40px;font-weight:700;color:var(--murekkep);text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s var(--egri),transform .5s var(--egri)}
+.acik .panel{opacity:1;pointer-events:auto}
+.acik .panel a{opacity:1;transform:none}
+.panel .dugme{font-family:Nunito;font-size:16px;margin-top:16px;align-self:flex-start}
+
+/* giriş */
+.giris{padding:144px 0 80px;overflow:hidden}
+.giris .kap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.giris h1{font-size:60px;line-height:62px;max-width:680px;margin:16px 0 32px}
+.giris h1 .vurgu{position:relative;white-space:nowrap;color:var(--turuncu)}
+.giris h1 .vurgu svg{position:absolute;left:0;right:0;bottom:-6px;width:100%;height:14px}
+.giris .alt{font-size:18px;line-height:28px;max-width:560px}
+.dugmeler{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.kanit{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:32px;font-size:14px;line-height:20px;font-weight:600}
+.kanit .yildiz{display:flex;align-items:center;gap:8px}
+.kanit .yildiz i{color:var(--gunes);font-size:18px}
+.kanit b{color:var(--murekkep);font-weight:700}
+.sahne{position:relative;aspect-ratio:4/4.6}
+.cerceve{position:absolute;inset:24px 16px 0 32px;border-radius:40px;overflow:hidden;border:3px solid var(--murekkep);box-shadow:12px 12px 0 var(--gok);background:var(--buz)}
+.cerceve img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.balon{position:absolute;z-index:2;background:var(--kar);border:2px solid var(--murekkep);border-radius:var(--r-lg);padding:12px 16px;box-shadow:0 4px 0 var(--murekkep);font-weight:700;font-size:14px;line-height:20px;color:var(--murekkep);display:flex;align-items:center;gap:12px}
+.balon i{font-size:24px}
+.balon small{display:block;font-weight:600;color:var(--soluk);font-size:12px;line-height:16px}
+.b1{left:0;bottom:56px}.b1 i{color:var(--mercan)}
+.b2{right:0;top:0}.b2 i{color:var(--nane)}
+.maskot{position:absolute;z-index:3;right:-8px;bottom:-16px;width:120px;animation:salla 4s var(--egri) infinite alternate}
+@keyframes salla{from{transform:rotate(-4deg)}to{transform:rotate(4deg) translateY(-4px)}}
+.konfeti{position:absolute;inset:0;pointer-events:none;z-index:0}
+
+/* tanıtım filmi */
+.cerceve>img{transition:transform .8s var(--egri),filter .8s var(--egri)}
+.oynat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;background:#fff;border:3px solid var(--murekkep);border-radius:999px;padding:8px 24px 8px 8px;box-shadow:0 5px 0 var(--murekkep);font:700 16px/24px Nunito,sans-serif;color:var(--murekkep);cursor:pointer;z-index:3;white-space:nowrap;transition:transform .3s var(--egri),box-shadow .3s var(--egri),opacity .4s var(--egri)}
+.oynat:hover{transform:translate(-50%,calc(-50% - 2px));box-shadow:0 7px 0 var(--murekkep)}
+.oynat:active{transform:translate(-50%,calc(-50% + 3px));box-shadow:0 1px 0 var(--murekkep)}
+.oynat-ic{width:48px;height:48px;border-radius:999px;background:var(--turuncu);display:grid;place-items:center;color:#fff;font-size:22px;border:2px solid var(--murekkep)}
+.oynat-ic i{margin-left:3px}
+.film{position:absolute;inset:0;background:var(--buz);opacity:0;pointer-events:none;transition:opacity .5s var(--egri);z-index:2;
+  background-image:radial-gradient(circle at 12% 18%,#FFC23D 0 6px,transparent 7px),radial-gradient(circle at 86% 12%,#FF8FB8 0 5px,transparent 6px),radial-gradient(circle at 78% 46%,#2EC4A0 0 4px,transparent 5px),radial-gradient(circle at 18% 62%,#9A86F0 0 5px,transparent 6px)}
+.oynuyor .film{opacity:1;pointer-events:auto}
+.oynuyor .oynat{opacity:0;pointer-events:none}
+.ilerleme{position:absolute;left:16px;right:16px;top:16px;height:6px;border-radius:999px;background:rgba(28,43,75,.15);overflow:hidden}
+.ilerleme i{display:block;height:100%;width:0;background:var(--murekkep);border-radius:999px}
+.sc{position:absolute;left:24px;right:24px;top:48px;bottom:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;opacity:0;transform:translateY(24px) scale(.96);transition:opacity .45s var(--egri),transform .6s var(--egri)}
+.sc.on{opacity:1;transform:none}
+.kabarcik{font-family:"Baloo 2";font-weight:700;font-size:60px;line-height:60px;color:var(--murekkep);background:#fff;border:3px solid var(--murekkep);border-radius:32px;padding:16px 32px;box-shadow:0 6px 0 var(--murekkep);position:relative}
+.kabarcik::after{content:"";position:absolute;right:40px;bottom:-18px;width:28px;height:28px;background:#fff;border-right:3px solid var(--murekkep);border-bottom:3px solid var(--murekkep);transform:rotate(45deg)}
+.sc-logo{width:220px;height:auto;margin-top:8px}
+.kart-b{background:#fff;border:2px solid var(--murekkep);border-radius:999px;padding:8px 16px;font-weight:700;color:var(--murekkep);display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 0 var(--murekkep);font-size:16px;line-height:22px}
+.kart-b i{font-size:22px}
+.dev{font-family:"Baloo 2";font-weight:700;font-size:72px;line-height:72px;color:var(--murekkep)}
+.dev small{display:block;font-size:24px;line-height:28px;color:var(--turuncu)}
+.saat{position:relative;width:200px;height:200px}
+.saat svg{width:100%;height:100%}
+.saat-dolum{stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.6s var(--egri)}
+.sc2.on .saat-dolum{stroke-dashoffset:0}
+.saat b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Baloo 2";font-size:60px;line-height:56px;color:var(--murekkep)}
+.saat b small{font-size:18px;line-height:20px;color:var(--soluk)}
+.seri{display:flex;align-items:center;gap:12px;width:min(320px,100%);border:2px solid var(--murekkep);border-radius:16px;padding:12px 16px;font-weight:700;color:var(--murekkep);box-shadow:0 4px 0 var(--murekkep);text-align:left;opacity:0;transform:translateX(-24px);transition:opacity .5s var(--egri),transform .5s var(--egri)}
+.seri i{font-size:24px}.seri b{font-family:"Baloo 2";font-size:20px}
+.sc3.on .seri{opacity:1;transform:none}
+.sc3.on .seri:nth-child(2){transition-delay:1.6s}.sc3.on .seri:nth-child(3){transition-delay:3.4s}
+.goz{width:120px;height:120px;border-radius:999px;background:var(--gunes);border:3px solid var(--murekkep);display:grid;place-items:center;font-size:64px;color:var(--murekkep);box-shadow:0 6px 0 var(--murekkep)}
+.alti{display:grid;grid-template-columns:repeat(3,48px);gap:12px}
+.alti span{width:48px;height:48px;border-radius:999px;border:2px solid var(--murekkep);transform:scale(0);transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.alti span:nth-child(1){background:var(--gunes)}.alti span:nth-child(2){background:var(--pembe)}.alti span:nth-child(3){background:var(--nane)}
+.alti span:nth-child(4){background:var(--gok)}.alti span:nth-child(5){background:var(--lila)}.alti span:nth-child(6){background:var(--mercan)}
+.sc5.on .alti span{transform:scale(1)}
+.sc5.on .alti span:nth-child(2){transition-delay:.12s}.sc5.on .alti span:nth-child(3){transition-delay:.24s}.sc5.on .alti span:nth-child(4){transition-delay:.36s}.sc5.on .alti span:nth-child(5){transition-delay:.48s}.sc5.on .alti span:nth-child(6){transition-delay:.6s}
+.kres{font-size:24px;line-height:32px;padding:12px 24px}
+.kres s{color:var(--soluk);text-decoration-thickness:3px;text-decoration-color:var(--mercan)}
+.kalpler{display:flex;gap:16px;font-size:48px}
+.kalpler i:nth-child(1){color:var(--mercan)}.kalpler i:nth-child(2){color:var(--gunes)}.kalpler i:nth-child(3){color:var(--lila)}
+.sc6.on .kalpler i{animation:zipla 1s var(--egri) infinite alternate}
+.sc6.on .kalpler i:nth-child(2){animation-delay:.2s}.sc6.on .kalpler i:nth-child(3){animation-delay:.4s}
+@keyframes zipla{to{transform:translateY(-12px)}}
+.dugme.buyuk{font-size:20px;line-height:28px;padding:16px 24px}
+.altyazi{position:absolute;left:16px;right:96px;bottom:24px;background:var(--murekkep);color:#fff;font-weight:700;font-size:16px;line-height:22px;padding:12px 16px;border-radius:16px;min-height:68px;display:flex;align-items:center}
+.sahne .maskot{transition:transform .7s var(--egri)}
+.sahne .balon{transition:opacity .4s var(--egri),transform .5s var(--egri)}
+.sahne.oynuyor-m .balon{opacity:0;transform:scale(.9);pointer-events:none}
+.sahne.oynuyor-m .altyazi{right:132px}
+@media (max-width:640px){ .sahne.oynuyor-m .altyazi{right:16px;bottom:128px;min-height:0} .sahne.oynuyor-m .maskot{transform:scale(1.15) translate(-4px,-6px)} .sc{bottom:150px} }
+.sahne.oynuyor-m .maskot{animation:none;transform:scale(1.35) translate(-6px,-10px);transform-origin:100% 100%}
+#gozler{transition:transform .12s}
+#kanat{transition:transform .25s var(--egri)}
+.el-salla #kanat{animation:salla-kanat .5s ease-in-out infinite alternate}
+@keyframes salla-kanat{from{transform:rotate(0)}to{transform:rotate(-38deg)}}
+.giris .kap{position:relative;z-index:1}
+
+/* bilgi şeridi */
+.serit{padding:0;margin-top:-16px}
+.serit ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.serit li{border:2px solid var(--murekkep);border-radius:var(--r-xl);padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;box-shadow:0 4px 0 var(--murekkep)}
+.serit .sayi{white-space:nowrap}
+.serit li:nth-child(1){background:var(--gunes)}
+.serit li:nth-child(2){background:var(--pembe)}
+.serit li:nth-child(3){background:var(--nane)}
+.serit li:nth-child(4){background:var(--gok)}
+.serit .sayi{font-family:"Baloo 2";font-size:36px;line-height:36px;font-weight:700;color:var(--murekkep)}
+.serit span{font-weight:700;color:var(--murekkep);font-size:14px;line-height:20px}
+
+/* nedir */
+.nedir .kap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.not-kutusu{margin-top:24px;background:var(--kar);border:2px dashed var(--mercan);border-radius:var(--r-lg);padding:16px;display:flex;gap:12px;font-weight:600}
+.not-kutusu i{color:var(--mercan);font-size:24px;flex-shrink:0}
+.kartlar3{display:grid;gap:16px}
+.mini{background:var(--kar);border:2px solid var(--murekkep);border-radius:var(--r-xl);padding:24px;display:flex;gap:16px;align-items:flex-start}
+.ikon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex-shrink:0;border:2px solid var(--murekkep)}
+.ikon i{font-size:24px;color:var(--murekkep)}
+.mini h3{font-size:20px;line-height:28px;margin-bottom:4px}
+
+/* 75 dakika */
+.dakika{background:var(--buz)}
+.dalga{position:absolute;left:0;right:0;height:40px;width:100%}
+.dalga.ust-d{top:-39px}.dalga.alt-d{bottom:-39px;transform:scaleY(-1)}
+.zaman{margin-top:48px}
+.cubuk{display:flex;height:56px;border-radius:999px;overflow:hidden;border:3px solid var(--murekkep);background:var(--kar)}
+.cubuk div{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--murekkep);font-size:14px;line-height:20px;transform-origin:left;transform:scaleX(0);transition:transform .8s var(--egri)}
+.cubuk div+div{border-left:3px solid var(--murekkep)}
+.gorundu .cubuk div{transform:scaleX(1)}
+.gorundu .cubuk div:nth-child(2){transition-delay:.25s}
+.gorundu .cubuk div:nth-child(3){transition-delay:.5s}
+.adimlar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:24px}
+.adim{background:var(--kar);border:2px solid var(--murekkep);border-radius:var(--r-xl);padding:24px;box-shadow:0 4px 0 var(--murekkep)}
+.adim .dk{display:inline-block;font-family:"Baloo 2";font-weight:700;font-size:14px;line-height:20px;padding:2px 12px;border-radius:999px;border:2px solid var(--murekkep);margin-bottom:12px}
+.adim h3{font-size:24px;line-height:28px;margin-bottom:8px}
+.ebeveyn{margin-top:24px;display:flex;align-items:center;gap:24px;background:var(--murekkep);color:#fff;border-radius:var(--r-xl);padding:24px 32px}
+.ebeveyn i{font-size:40px;color:var(--gunes)}
+.ebeveyn h3{color:#fff;font-size:24px;line-height:32px}
+.ebeveyn p{color:#D7DEEE}
+
+/* slogan */
+.slogan{padding:128px 0}
+.slogan p{font-family:"Baloo 2";font-weight:700;font-size:48px;line-height:56px;color:var(--murekkep);max-width:880px;margin-inline:auto;text-align:center}
+.slogan .k{opacity:.25;transition:opacity .6s var(--egri),color .6s var(--egri)}
+.slogan .k.on{opacity:1}
+.slogan .k.renk.on{color:var(--turuncu)}
+
+/* kazanımlar */
+.kazan{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.kz{border:2px solid var(--murekkep);border-radius:var(--r-xl);padding:32px;background:var(--kar);transition:transform .5s var(--egri)}
+.kz:hover{transform:translateY(-4px) rotate(-.5deg)}
+.kz .ikon{margin-bottom:16px}
+.kz h3{font-size:24px;line-height:32px;margin-bottom:8px}
+.kz.genis{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:0;overflow:hidden}
+.kz.genis .ic{padding:32px}
+.kz.genis img{height:100%;width:100%;object-fit:cover;min-height:260px}
+
+/* temalar */
+.temalar{background:var(--gunes)}
+.tema-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.tema{background:var(--kar);border:2px solid var(--murekkep);border-radius:var(--r-xl);overflow:hidden;box-shadow:0 6px 0 var(--murekkep)}
+.tema img{aspect-ratio:4/3;height:auto;object-fit:cover;width:100%;border-bottom:2px solid var(--murekkep)}
+.tema .ic{padding:24px}
+.tema small{font-weight:700;color:var(--soluk);font-size:12px;line-height:16px}
+.tema h3{font-size:24px;line-height:32px;margin:4px 0 8px}
+.tema .kaz{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:20px;font-weight:600}
+.tema .kaz i{color:var(--nane);font-size:20px;flex-shrink:0}
+
+/* yaş grupları */
+.yas .kap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.yas-liste{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.yg{border:2px solid var(--murekkep);border-radius:var(--r-xl);padding:24px;background:var(--kar)}
+.yg .ay{font-family:"Baloo 2";font-weight:700;font-size:30px;line-height:36px;color:var(--murekkep)}
+.yg .ay span{font-size:16px}
+.yg p{font-size:14px;line-height:20px;margin-top:4px}
+.yg:nth-child(1){background:#FFE3EE}.yg:nth-child(2){background:#DDF5EE}.yg:nth-child(3){background:#E6F3FC}.yg:nth-child(4){background:#FFF1CC}.yg:nth-child(5){background:#ECE7FF}
+.yg.not{background:var(--murekkep);color:#D7DEEE;display:flex;flex-direction:column;justify-content:center}
+.yg.not b{color:#fff}
+.gunler{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.gunler span{padding:8px 16px;border-radius:999px;border:2px solid var(--murekkep);font-weight:700;font-size:14px;line-height:20px;background:var(--kar)}
+.gunler span.kapali{opacity:.4;text-decoration:line-through}
+
+/* paketler */
+.paket-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;align-items:stretch}
+.pk{position:relative;border:3px solid var(--murekkep);border-radius:32px;padding:32px;background:var(--kar);display:flex;flex-direction:column;gap:16px;box-shadow:0 6px 0 var(--murekkep)}
+.pk .ust-renk{height:12px;border-radius:999px;width:64px}
+.pk h3{font-size:30px;line-height:36px}
+.pk h3 small{display:block;font-family:Nunito;font-size:14px;line-height:20px;color:var(--soluk);font-weight:700}
+.pk ul{list-style:none;padding:0;display:grid;gap:8px;font-weight:600;font-size:14px;line-height:20px}
+.pk li{display:flex;gap:8px}
+.pk li i{color:var(--nane);font-size:20px}
+.pk .dugme{margin-top:auto}
+.pk.one{background:var(--murekkep);color:#D7DEEE}
+.pk.one h3{color:#fff}.pk.one h3 small{color:var(--gunes)}
+.pk.one li i{color:var(--gunes)}
+.pk .rozet{position:absolute;top:-16px;right:24px;background:var(--gunes);color:var(--murekkep);border:2px solid var(--murekkep);border-radius:999px;padding:4px 12px;font-weight:700;font-size:12px;line-height:16px}
+.esnek{margin-top:24px;text-align:center;font-weight:600}
+
+/* galeri */
+.galeri{background:var(--murekkep);color:#D7DEEE}
+.galeri .bas h2{color:#fff}
+.galeri .etiket{background:var(--gunes)}
+.kolaj{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px;margin-top:48px}
+.kolaj figure{border-radius:var(--r-xl);overflow:hidden;border:3px solid #fff;position:relative}
+.kolaj img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--egri)}
+.kolaj figure:hover img{transform:scale(1.04)}
+.kolaj figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--murekkep);font-weight:700;font-size:12px;line-height:16px;padding:4px 12px;border-radius:999px}
+.kolaj .f1{grid-column:span 2;grid-row:span 2}
+.kolaj .f4{grid-row:span 2}
+.yorum{margin-top:48px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;background:#26375C;border-radius:var(--r-xl);padding:32px}
+.yorum blockquote{font-family:"Baloo 2";font-size:24px;line-height:32px;color:#fff;font-weight:600}
+.yorum cite{display:block;margin-top:8px;font-style:normal;font-size:14px;line-height:20px}
+.puan{text-align:center;background:#fff;color:var(--murekkep);border-radius:var(--r-lg);padding:16px 24px}
+.puan b{font-family:"Baloo 2";font-size:36px;line-height:40px;display:block}
+.puan .yildizlar{color:var(--gunes);font-size:18px}
+.puan small{font-weight:700;font-size:12px;line-height:16px;color:var(--soluk)}
+
+/* sss */
+.sss-liste{max-width:800px;margin:48px auto 0;display:grid;gap:12px}
+details{background:var(--kar);border:2px solid var(--murekkep);border-radius:var(--r-lg);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 24px;font-weight:700;font-size:18px;line-height:28px;color:var(--murekkep);display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary i{transition:transform .5s var(--egri);font-size:20px;flex-shrink:0}
+details[open] summary i{transform:rotate(45deg)}
+details[open]{background:#FFFDF7}
+details p{padding:0 24px 24px}
+
+/* iletişim */
+.iletisim{padding-bottom:128px}
+.son{background:var(--turuncu);border:3px solid var(--murekkep);border-radius:40px;box-shadow:0 8px 0 var(--murekkep);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.son .ic{padding:48px}
+.son h2{font-size:48px;line-height:52px;color:#fff;margin:16px 0 12px}
+.son p{color:#FFF3E8;font-size:18px;line-height:28px}
+.son .dugme.d-ana{background:var(--gunes);color:var(--murekkep)}
+.adres{display:grid;gap:16px;margin-top:32px;color:#fff;font-weight:600}
+.adres div{display:flex;gap:12px;align-items:flex-start}
+.adres i{font-size:24px;flex-shrink:0}
+.adres a{color:#fff}
+.harita{border-left:3px solid var(--murekkep);min-height:420px;background:var(--buz)}
+.harita iframe{width:100%;height:100%;border:0;display:block;min-height:420px}
+
+footer{padding:32px 0 112px;font-size:14px;line-height:20px;text-align:center;color:var(--soluk)}
+footer a{font-weight:700}
+
+/* telefon alt çubuk */
+.alt-cubuk{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:45;background:#fff;border:2px solid var(--murekkep);border-radius:999px;box-shadow:0 4px 0 var(--murekkep);padding:6px;gap:6px}
+.alt-cubuk a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 8px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;line-height:20px;color:var(--murekkep)}
+.alt-cubuk a i{font-size:20px}
+.alt-cubuk .ara{background:var(--turuncu);color:#fff}
+.alt-cubuk .wp{background:var(--nane);color:#fff}
+
+/* belirme */
+.bel{opacity:0;transform:translateY(32px);transition:opacity .7s var(--egri),transform .7s var(--egri)}
+.bel.gorundu{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .menu nav,.menu>.dugme{display:none}
+  .mb{display:block}
+  .giris .kap,.nedir .kap,.yas .kap,.son{grid-template-columns:1fr}
+  .giris{padding-top:112px}
+  .sahne{max-width:520px;width:100%;margin-inline:auto}
+  .serit ul{grid-template-columns:repeat(2,1fr)}
+  .kazan,.tema-izgara,.paket-izgara{grid-template-columns:1fr 1fr}
+  .kz.genis{grid-column:span 2}
+  .harita{border-left:0;border-top:3px solid var(--murekkep)}
+  .kolaj{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .giris h1{font-size:40px;line-height:44px}
+  .giris h1 .vurgu{white-space:normal}
+  .bas h2,.son h2{font-size:36px;line-height:40px}
+  .slogan{padding:80px 0}
+  .slogan p{font-size:30px;line-height:36px}
+  .serit li{padding:16px;flex-direction:column;align-items:flex-start;gap:4px}
+  .serit .sayi{font-size:30px;line-height:30px}
+  .kazan,.tema-izgara,.paket-izgara,.yas-liste,.adimlar{grid-template-columns:1fr}
+  .kz.genis{grid-column:auto;grid-template-columns:1fr}
+  .kz.genis img{min-height:220px}
+  .ebeveyn{flex-direction:column;align-items:flex-start;padding:24px}
+  .yorum{grid-template-columns:1fr;padding:24px}
+  .son .ic{padding:32px 24px}
+  .kolaj{grid-auto-rows:160px}
+  .alt-cubuk{display:flex}
+  .dugmeler .dugme{flex:1 1 100%}
+  .maskot{width:88px}
+  .sc{left:16px;right:16px;top:36px;bottom:104px;gap:12px}
+  .kabarcik{font-size:40px;line-height:44px;padding:12px 24px}
+  .sc-logo{width:160px}
+  .dev{font-size:48px;line-height:48px}.dev small{font-size:18px;line-height:24px}
+  .saat{width:150px;height:150px}.saat b{font-size:44px;line-height:44px}
+  .seri{padding:8px 12px;font-size:14px;line-height:20px}
+  .goz{width:88px;height:88px;font-size:48px}
+  .alti{grid-template-columns:repeat(3,36px)}.alti span{width:36px;height:36px}
+  .kres{font-size:18px;line-height:24px}
+  .altyazi{font-size:14px;line-height:20px;right:76px;bottom:16px;min-height:60px;padding:8px 12px}
+  .oynat{font-size:14px;padding:6px 16px 6px 6px}
+  .b2{top:-8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .bel{opacity:1;transform:none}
+  .slogan .k{opacity:1}
+  .cubuk div{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe atla</a>
+
+<!-- penguen maskotu (tekrar kullanılır) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="penguen" viewBox="0 0 120 140">
+    <ellipse cx="38" cy="132" rx="14" ry="6" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="3"/>
+    <ellipse cx="82" cy="132" rx="14" ry="6" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="3"/>
+    <path d="M14 74 Q2 92 10 108" stroke="#1C2B4B" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M106 74 Q122 84 114 104" stroke="#1C2B4B" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <ellipse cx="60" cy="76" rx="48" ry="56" fill="#1C2B4B"/>
+    <ellipse cx="60" cy="88" rx="33" ry="42" fill="#fff"/>
+    <ellipse cx="44" cy="50" rx="13" ry="14" fill="#fff"/>
+    <ellipse cx="76" cy="50" rx="13" ry="14" fill="#fff"/>
+    <circle cx="47" cy="52" r="6" fill="#1C2B4B"/><circle cx="73" cy="52" r="6" fill="#1C2B4B"/>
+    <circle cx="49" cy="50" r="2" fill="#fff"/><circle cx="75" cy="50" r="2" fill="#fff"/>
+    <path d="M50 64 Q60 58 70 64 Q60 76 50 64Z" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="34" cy="70" rx="7" ry="4" fill="#FF8FB8" opacity=".8"/>
+    <ellipse cx="86" cy="70" rx="7" ry="4" fill="#FF8FB8" opacity=".8"/>
+    <path d="M40 22 Q60 -2 80 22 Z" fill="#FFC23D" stroke="#1C2B4B" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="60" cy="6" r="6" fill="#FF6F61" stroke="#1C2B4B" stroke-width="3"/>
+  </symbol>
+</svg>
+
+<header class="ust" id="ust">
+  <div class="menu">
+    <a class="logo" href="#ust" aria-label="Penguen Gelişimsel Oyun Grubu ana sayfa">
+      <img src="img/logo-isaret.png" alt="" width="46" height="42">
+      <span><b>Penguen</b><small>Gelişimsel Oyun Grubu</small></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <a href="#nasil">Nasıl işliyor</a>
+      <a href="#kazanim">Kazanımlar</a>
+      <a href="#yas">Yaş grupları</a>
+      <a href="#paket">Paketler</a>
+      <a href="#sss">Sorular</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="dugme d-ana" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>Hemen ara</a>
+    <button class="mb" id="mb" aria-label="Menüyü aç" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="panel" id="panel" aria-hidden="true">
+  <a href="#nasil">Nasıl işliyor</a>
+  <a href="#kazanim">Kazanımlar</a>
+  <a href="#yas">Yaş grupları</a>
+  <a href="#paket">Paketler</a>
+  <a href="#sss">Sorular</a>
+  <a href="#iletisim">İletişim</a>
+  <a class="dugme d-ana" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>0505 803 22 13</a>
+</div>
+
+<main id="icerik">
+
+<!-- GİRİŞ -->
+<section class="giris">
+  <svg class="konfeti" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <circle cx="1320" cy="640" r="12" fill="#FF8FB8"/>
+    <rect x="1380" y="180" width="14" height="14" rx="3" fill="#FF6F61" transform="rotate(-15 1387 187)"/>
+    <path d="M1200 90 q14 -14 28 0 t28 0" stroke="#3BA9E8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div class="kap">
+    <div>
+      <span class="etiket"><i class="ph-fill ph-map-pin"></i>Onikişubat, Kahramanmaraş</span>
+      <h1>Çocuğunuz oynarken büyüsün, <span class="vurgu">siz de yanında olun<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q75 2 150 8 T298 6" stroke="#FFC23D" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span></h1>
+      <p class="alt">12 ile 60 ay arası çocuklar için <b>ebeveyn katılımlı gelişimsel oyun grubu</b>. Her oturumda en fazla 6 çocuk, çocuk gelişimi uzmanı eşliğinde serbest oyun, masa başı etkinlik ve hikâye saati.</p>
+      <div class="dugmeler">
+        <a class="dugme d-ana" href="tel:+905058032213"><i class="ph-bold ph-phone-call"></i>Arayın, tanışalım</a>
+        <a class="dugme d-ikinci" href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener"><i class="ph-bold ph-instagram-logo"></i>Instagram'da görün</a>
+      </div>
+      <div class="kanit">
+        <span class="yildiz"><i class="ph-fill ph-star"></i><b>4,5</b> Google puanı · 17 yorum</span>
+        <span><b>3.000+</b> Instagram takipçisi</span>
+      </div>
+    </div>
+    <div class="sahne">
+      <div class="cerceve" id="sahne">
+        <img src="img/oyun-odasi.jpg" alt="Penguen oyun odası: renkli oyun çadırı, trambolin ve masa başında oyun hamuru etkinliği yapan çocuklar" width="900" height="1200" fetchpriority="high">
+        <audio id="ses" src="tanitim.mp3" preload="metadata"></audio>
+        <div class="film" aria-hidden="true">
+          <div class="ilerleme"><i id="ilerleme"></i></div>
+          <div class="sc sc0"><div class="kabarcik">Merhaba!</div><img src="img/logo.png" alt="" class="sc-logo"></div>
+          <div class="sc sc1"><div class="kart-b"><i class="ph-fill ph-map-pin" style="color:var(--mercan)"></i>Kahramanmaraş</div><div class="dev">12–60<small>ay</small></div><div class="kart-b"><i class="ph-fill ph-heart" style="color:var(--pembe)"></i>Ebeveyn katılımlı</div></div>
+          <div class="sc sc2"><div class="saat"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-width="14"/><circle class="saat-dolum" cx="60" cy="60" r="50" fill="none" stroke="var(--turuncu)" stroke-width="14" stroke-linecap="round" pathLength="100" transform="rotate(-90 60 60)"/></svg><b>75<small>dakika</small></b></div></div>
+          <div class="sc sc3"><div class="seri" style="background:var(--gunes)"><i class="ph-fill ph-cube"></i><b>30 dk</b> Serbest oyun</div><div class="seri" style="background:var(--nane)"><i class="ph-fill ph-scissors"></i><b>30 dk</b> Uzmanla masa başı</div><div class="seri" style="background:var(--pembe)"><i class="ph-fill ph-book-open"></i><b>15 dk</b> Hikâye ve şarkı</div></div>
+          <div class="sc sc4"><div class="goz"><i class="ph-fill ph-eye"></i></div><div class="kart-b">Ebeveyn alanından<br>her anını izleyin</div></div>
+          <div class="sc sc5"><div class="alti"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="dev">En fazla 6<small>çocuk</small></div></div>
+          <div class="sc sc6"><div class="kart-b kres"><s>Kreş</s> Oyun grubu</div><div class="kalpler"><i class="ph-fill ph-heart"></i><i class="ph-fill ph-smiley"></i><i class="ph-fill ph-star"></i></div></div>
+          <div class="sc sc7"><a class="dugme d-ana buyuk" href="tel:+905058032213" tabindex="-1"><i class="ph-bold ph-phone-call"></i>0505 803 22 13</a><div class="kart-b">Hemen arayın, tanışalım</div></div>
+          <p class="altyazi" id="altyazi"></p>
+        </div>
+        <button class="oynat" id="oynat" type="button"><span class="oynat-ic"><i class="ph-fill ph-play"></i></span><span id="oynat-yazi">Tanıtımı izle · 30 sn</span></button>
+      </div>
+      <div class="balon b2"><i class="ph-fill ph-users-three"></i><span>En fazla 6 çocuk<small>her oturumda</small></span></div>
+      <div class="balon b1"><i class="ph-fill ph-heart"></i><span>Ebeveyn katılımlı<small>çocuğunuzu izleyin</small></span></div>
+      <svg class="maskot" id="maskot" viewBox="0 0 120 140" role="img" aria-label="Penguen maskotu">
+        <ellipse cx="38" cy="132" rx="14" ry="6" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="3"/>
+        <ellipse cx="82" cy="132" rx="14" ry="6" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="3"/>
+        <path d="M14 74 Q2 92 10 108" stroke="#1C2B4B" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <g id="kanat" style="transform-origin:104px 76px"><path d="M106 74 Q122 84 114 104" stroke="#1C2B4B" stroke-width="14" stroke-linecap="round" fill="none"/></g>
+        <ellipse cx="60" cy="76" rx="48" ry="56" fill="#1C2B4B"/>
+        <ellipse cx="60" cy="88" rx="33" ry="42" fill="#fff"/>
+        <g id="gozler" style="transform-origin:60px 50px">
+          <ellipse cx="44" cy="50" rx="13" ry="14" fill="#fff"/><ellipse cx="76" cy="50" rx="13" ry="14" fill="#fff"/>
+          <circle cx="47" cy="52" r="6" fill="#1C2B4B"/><circle cx="73" cy="52" r="6" fill="#1C2B4B"/>
+          <circle cx="49" cy="50" r="2" fill="#fff"/><circle cx="75" cy="50" r="2" fill="#fff"/>
+        </g>
+        <ellipse id="agiz" cx="60" cy="66" rx="8" ry="0.5" fill="#7A2333"/>
+        <path id="altgaga" d="M51 65 Q60 73 69 65 Q60 68 51 65Z" fill="#E2701F" stroke="#1C2B4B" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M50 64 Q60 56 70 64 Q60 69 50 64Z" fill="#FF8A3D" stroke="#1C2B4B" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="34" cy="70" rx="7" ry="4" fill="#FF8FB8" opacity=".8"/><ellipse cx="86" cy="70" rx="7" ry="4" fill="#FF8FB8" opacity=".8"/>
+        <path d="M40 22 Q60 -2 80 22 Z" fill="#FFC23D" stroke="#1C2B4B" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="60" cy="6" r="6" fill="#FF6F61" stroke="#1C2B4B" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- BİLGİ ŞERİDİ -->
+<section class="serit" aria-label="Kısa bilgiler">
+  <ul class="kap">
+    <li class="bel"><span class="sayi">75</span><span>dakikalık oturumlar</span></li>
+    <li class="bel"><span class="sayi">6</span><span>çocuğa kadar küçük grup</span></li>
+    <li class="bel"><span class="sayi">12–60</span><span>ay arası çocuklar</span></li>
+    <li class="bel"><span class="sayi">5</span><span>gün: Salı'dan Cumartesi'ye</span></li>
+  </ul>
+</section>
+
+<!-- NEDİR -->
+<section class="nedir">
+  <div class="kap">
+    <div class="bas bel">
+      <span class="etiket"><i class="ph-fill ph-puzzle-piece"></i>Penguen nedir?</span>
+      <h2>Kreşe erken, evde sıkılıyorsa: burası tam ona göre</h2>
+      <p>Penguen, çocuk gelişimini ve akran öğrenmesini destekleyen, çocukların sosyalleşme imkânı bulduğu bir oyun grubudur. Çocuğunuz yaşıtlarıyla oynar, paylaşmayı ve sırasını beklemeyi öğrenir; siz de onun her adımını yakından görürsünüz.</p>
+      <div class="not-kutusu"><i class="ph-fill ph-info"></i><span>Okul öncesi eğitim kurumu değiliz. Çocuğunuz bizimle gün boyu kalmaz, oturumlara sizinle birlikte gelir.</span></div>
+    </div>
+    <div class="kartlar3">
+      <div class="mini bel"><div class="ikon" style="background:#FFE3EE"><i class="ph-bold ph-hand-heart"></i></div><div><h3>Sizinle birlikte, ama bağımsız</h3><p>Ebeveyne ayrılan alanda oturup çocuğunuzu gözlemlersiniz. Çocuk oyunda, siz görüş alanında.</p></div></div>
+      <div class="mini bel"><div class="ikon" style="background:#DDF5EE"><i class="ph-bold ph-student"></i></div><div><h3>Uzman eşliğinde</h3><p>Masa başı etkinlikler çocuk gelişimi uzmanıyla, yaşa uygun hedeflerle yapılır.</p></div></div>
+      <div class="mini bel"><div class="ikon" style="background:#FFF1CC"><i class="ph-bold ph-calendar-check"></i></div><div><h3>Programı siz seçersiniz</h3><p>Haftada kaç gün geleceğinize siz karar verirsiniz. Zorunlu bir gün sayısı yok.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 75 DAKİKA -->
+<section class="dakika" id="nasil">
+  <svg class="dalga ust-d" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 Q120 0 240 20 T480 20 T720 20 T960 20 T1200 20 T1440 20 V40Z" fill="#E3F4FD"/></svg>
+  <div class="kap">
+    <div class="bas ortala bel">
+      <span class="etiket"><i class="ph-fill ph-clock"></i>Nasıl işliyor?</span>
+      <h2>Penguen'de 75 dakika böyle geçer</h2>
+      <p>Her oturum aynı sıcak ritimle ilerler. Çocuk neyin ne zaman olacağını bilir, kendini güvende hisseder.</p>
+    </div>
+    <div class="zaman bel">
+      <div class="cubuk" aria-hidden="true">
+        <div style="flex:30;background:var(--gunes)">30 dk</div>
+        <div style="flex:30;background:var(--nane)">30 dk</div>
+        <div style="flex:15;background:var(--pembe)">15</div>
+      </div>
+      <div class="adimlar">
+        <div class="adim"><span class="dk" style="background:var(--gunes)">İlk 30 dakika</span><h3>Serbest oyun</h3><p>Çadır, trambolin, oyun mutfağı, bloklar... Çocuk ilgisini çeken köşeyi seçer, arkadaşlarıyla kendiliğinden kaynaşır.</p></div>
+        <div class="adim"><span class="dk" style="background:var(--nane)">Sonraki 30 dakika</span><h3>Masa başı etkinlik</h3><p>Çocuk gelişimi uzmanı ile haftanın temasına göre el becerisi, boyama, oyun hamuru, makas ve duyusal çalışmalar.</p></div>
+        <div class="adim"><span class="dk" style="background:var(--pembe)">Son 15 dakika</span><h3>Hikâye ve şarkı</h3><p>Hikâye saati ya da hareketli şarkılarla eğlenerek kapanış.</p></div>
+      </div>
+      <div class="ebeveyn">
+        <i class="ph-fill ph-eye"></i>
+        <div><h3>Siz bu sırada neredesiniz?</h3><p>Size ayrılan alanda oturup çocuğunuzu gözlemlersiniz. Arkadaşlarıyla nasıl iletişim kurduğunu, neye ilgi duyduğunu kendi gözünüzle görürsünüz.</p></div>
+      </div>
+    </div>
+  </div>
+  <svg class="dalga alt-d" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 Q120 0 240 20 T480 20 T720 20 T960 20 T1200 20 T1440 20 V40Z" fill="#E3F4FD"/></svg>
+</section>
+
+<!-- SLOGAN -->
+<section class="slogan" aria-label="Penguen'in yaklaşımı">
+  <div class="kap"><p id="slogan">Oyun, çocuğun en ciddi işidir. Biz o işe güvenli, renkli ve <span data-renk>sevgi dolu</span> bir alan açıyoruz.</p></div>
+</section>
+
+<!-- KAZANIMLAR -->
+<section id="kazanim" style="padding-top:0">
+  <div class="kap">
+    <div class="bas bel">
+      <span class="etiket"><i class="ph-fill ph-plant"></i>Kazanımlar</span>
+      <h2>Oyunun içinde neler gelişir?</h2>
+      <p>Her etkinlik bir amaca hizmet eder. Çocuk sadece eğlendiğini düşünür; biz arkada hangi becerinin desteklendiğini bilerek planlarız.</p>
+    </div>
+    <div class="kazan">
+      <div class="kz genis bel">
+        <div class="ic"><div class="ikon" style="background:var(--gunes)"><i class="ph-bold ph-users"></i></div><h3>Sosyalleşme ve akran öğrenmesi</h3><p>Küçük grupta oynayan çocuk paylaşmayı, sırasını beklemeyi ve arkadaşını izleyerek yeni şeyler denemeyi öğrenir.</p></div>
+        <img src="img/serbest-oyun.jpg" alt="Oyun minderinde birlikte oynayan çocuklar" loading="lazy" width="900" height="1200">
+      </div>
+      <div class="kz bel"><div class="ikon" style="background:var(--pembe)"><i class="ph-bold ph-hand-pointing"></i></div><h3>İnce motor beceriler</h3><p>Makas, oyun hamuru, boncuk ve fırça; kalem tutmaya hazırlayan küçük kas çalışmaları.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--nane)"><i class="ph-bold ph-chat-circle-dots"></i></div><h3>Dil ve iletişim</h3><p>Hikâye saati ve şarkılarla kelime dağarcığı genişler, kendini ifade etme cesareti artar.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--lila)"><i class="ph-bold ph-paint-brush"></i></div><h3>Yaratıcılık ve hayal gücü</h3><p>Tasarım, boyama ve rol oyunları ile çocuk kendi fikrini üretir.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--gok)"><i class="ph-bold ph-person-simple-run"></i></div><h3>Hareket ve denge</h3><p>Trambolin, denge tahtası ve hareketli şarkılarla büyük kaslar ve koordinasyon.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMALAR -->
+<section class="temalar">
+  <div class="kap">
+    <div class="bas bel">
+      <span class="etiket"><i class="ph-fill ph-sparkle"></i>Her hafta yeni bir tema</span>
+      <h2>Bu haftalar Penguen'de neler yaptık?</h2>
+      <p>Her haftanın bir teması ve kazanımı var. Haftalık programı ve temayı Instagram hesabımızda paylaşıyoruz.</p>
+    </div>
+    <div class="tema-izgara">
+      <article class="tema bel"><img src="img/makas-calismasi.jpg" alt="Çocuk makas ve oyun hamuruyla çalışıyor" loading="lazy" width="900" height="1200"><div class="ic"><small>Tema</small><h3>El becerileri ve makas çalışmaları</h3><p class="kaz"><i class="ph-fill ph-check-circle"></i>İnce motor beceri, el göz koordinasyonu ve makas kullanma becerisi.</p></div></article>
+      <article class="tema bel"><img src="img/boyama.jpg" alt="Önlüklü çocuk dondurma çubuğundan çerçeve boyuyor" loading="lazy" width="900" height="1200"><div class="ic"><small>Tema</small><h3>Tasarım</h3><p class="kaz"><i class="ph-fill ph-check-circle"></i>Yaratıcılık, hayal gücü ve özgün düşünme becerisi.</p></div></article>
+      <article class="tema bel"><img src="img/su-oyunu.jpg" alt="Çocuklar su dolu masada oyuncak araçları yıkıyor" loading="lazy" width="900" height="1200"><div class="ic"><small>Tema</small><h3>Meslekleri keşfediyoruz</h3><p class="kaz"><i class="ph-fill ph-check-circle"></i>Ustalar gibi duvar ördük, oto yıkamacı olduk, kum ve iş makineleriyle çalıştık.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- YAŞ GRUPLARI -->
+<section class="yas" id="yas">
+  <div class="kap">
+    <div class="bas bel">
+      <span class="etiket"><i class="ph-fill ph-baby"></i>Yaş grupları</span>
+      <h2>Her yaşın kendi grubu var</h2>
+      <p>Çocuklar gelişim dönemine uygun, yakın yaştaki arkadaşlarıyla aynı oturuma alınır. Böylece etkinlikler ne çok kolay ne çok zor olur.</p>
+      <div class="gunler" aria-label="Oturum günleri">
+        <span class="kapali">Pzt</span><span>Salı</span><span>Çarşamba</span><span>Perşembe</span><span>Cuma</span><span>Cumartesi</span><span class="kapali">Paz</span>
+      </div>
+      <p style="margin-top:16px;font-size:14px;line-height:20px">Oturum saatleri yaş grubuna göre değişir. Size uygun saati öğrenmek için arayın.</p>
+    </div>
+    <div class="yas-liste">
+      <div class="yg bel"><div class="ay">18–24 <span>ay</span></div><p>İlk sosyal deneyim, keşif ve duyusal oyun</p></div>
+      <div class="yg bel"><div class="ay">24–36 <span>ay</span></div><p>Paylaşma, taklit ve ilk el becerileri</p></div>
+      <div class="yg bel"><div class="ay">30–42 <span>ay</span></div><p>Kendini ifade etme, grup oyunlarına katılma</p></div>
+      <div class="yg bel"><div class="ay">36–48 <span>ay</span></div><p>Makas, boyama ve kurallı oyunlar</p></div>
+      <div class="yg bel"><div class="ay">42–60 <span>ay</span></div><p>Problem çözme, hayal gücü ve okula hazırlık becerileri</p></div>
+      <div class="yg not bel"><p><b>Çocuğunuz 12 aylık mı?</b> Arayın, en uygun grubu birlikte belirleyelim.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAKETLER -->
+<section id="paket" style="padding-top:0">
+  <div class="kap">
+    <div class="bas ortala bel">
+      <span class="etiket"><i class="ph-fill ph-gift"></i>Paketler</span>
+      <h2>Haftada kaç gün geleceğinize siz karar verin</h2>
+      <p>Tüm paketlerde oturum yapısı aynıdır: 75 dakika, en fazla 6 çocuk, uzman eşliğinde. Fark sadece haftalık sıklıkta.</p>
+    </div>
+    <div class="paket-izgara">
+      <div class="pk bel">
+        <div class="ust-renk" style="background:var(--gok)"></div>
+        <h3><small>Tanışma ritmi</small>Haftada 1 gün</h3>
+        <ul>
+          <li><i class="ph-fill ph-check-circle"></i>Yeni ortama yumuşak bir başlangıç</li>
+          <li><i class="ph-fill ph-check-circle"></i>Haftanın temasına katılım</li>
+          <li><i class="ph-fill ph-check-circle"></i>Ebeveyn gözlem alanı</li>
+        </ul>
+        <a class="dugme d-ikinci" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>Fiyat için arayın</a>
+      </div>
+      <div class="pk one bel">
+        <span class="rozet">Arkadaşlıklar pekişir</span>
+        <div class="ust-renk" style="background:var(--gunes)"></div>
+        <h3><small>Düzenli ritim</small>Haftada 2 gün</h3>
+        <ul>
+          <li><i class="ph-fill ph-check-circle"></i>Aynı arkadaşlarla daha sık buluşma</li>
+          <li><i class="ph-fill ph-check-circle"></i>Rutine daha hızlı alışma</li>
+          <li><i class="ph-fill ph-check-circle"></i>Temalar arası tekrar ve pekiştirme</li>
+        </ul>
+        <a class="dugme d-ana" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>Fiyat için arayın</a>
+      </div>
+      <div class="pk bel">
+        <div class="ust-renk" style="background:var(--mercan)"></div>
+        <h3><small>Yoğun program</small>Haftada 3 gün ve üzeri</h3>
+        <ul>
+          <li><i class="ph-fill ph-check-circle"></i>Sosyalleşmeye en çok zaman</li>
+          <li><i class="ph-fill ph-check-circle"></i>Kreş öncesi alışma için güçlü hazırlık</li>
+          <li><i class="ph-fill ph-check-circle"></i>Gelişimi yakından takip etme fırsatı</li>
+        </ul>
+        <a class="dugme d-ikinci" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>Fiyat için arayın</a>
+      </div>
+    </div>
+    <p class="esnek bel">Kontenjan her oturumda 6 çocukla sınırlı. Ön kayıt için: <a href="tel:+905058032213"><b>0505 803 22 13</b></a></p>
+  </div>
+</section>
+
+<!-- GALERİ -->
+<section class="galeri">
+  <div class="kap">
+    <div class="bas bel">
+      <span class="etiket"><i class="ph-fill ph-camera"></i>Penguen'den kareler</span>
+      <h2>75 dakikadan kesitler</h2>
+      <p>Aydınlık, temiz ve rengarenk bir oyun alanı. Daha fazlası her hafta Instagram'da.</p>
+    </div>
+    <div class="kolaj">
+      <figure class="f1 bel"><img src="img/masa-basi.jpg" alt="Uzman eşliğinde masa başında tahta bloklar ve köpükle duyusal etkinlik" loading="lazy" width="900" height="1200"><figcaption>Masa başı etkinlik</figcaption></figure>
+      <figure class="bel"><img src="img/makas-calismasi.jpg" alt="Oyun hamuru ve makas çalışması" loading="lazy" width="900" height="1200"><figcaption>El becerisi</figcaption></figure>
+      <figure class="f4 bel"><img src="img/boyama.jpg" alt="Boyama yapan çocuk" loading="lazy" width="900" height="1200"><figcaption>Tasarım haftası</figcaption></figure>
+      <figure class="bel"><img src="img/serbest-oyun.jpg" alt="Serbest oyun zamanı" loading="lazy" width="900" height="1200"><figcaption>Serbest oyun</figcaption></figure>
+    </div>
+    <div class="yorum bel">
+      <div>
+        <blockquote>“Hocamız sizi gerçekten çok seviyoruz, elinizden geleni yapıyorsunuz.”</blockquote>
+        <cite>Bir Penguen velisi, Instagram yorumu</cite>
+      </div>
+      <a class="puan" href="https://www.google.com/maps/search/?api=1&query=Penguen+Geli%C5%9Fimsel+Oyun+Grubu+Kahramanmara%C5%9F" target="_blank" rel="noopener" style="text-decoration:none">
+        <b>4,5</b><span class="yildizlar"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i></span><br><small>Google · 17 yorum</small>
+      </a>
+    </div>
+    <div class="dugmeler bel" style="justify-content:center">
+      <a class="dugme d-ana" href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener"><i class="ph-bold ph-instagram-logo"></i>Instagram'da daha fazlası</a>
+    </div>
+  </div>
+</section>
+
+<!-- SSS -->
+<section id="sss">
+  <div class="kap">
+    <div class="bas ortala bel">
+      <span class="etiket"><i class="ph-fill ph-question"></i>Sık sorulanlar</span>
+      <h2>Aklınıza takılanlar</h2>
+    </div>
+    <div class="sss-liste">
+      <details class="bel"><summary>Penguen bir kreş mi?<i class="ph-bold ph-plus"></i></summary><p>Hayır. Okul öncesi eğitim kurumu değiliz. Penguen, çocuk gelişimini ve akran öğrenmesini destekleyen, çocukların sosyalleşme imkânı bulduğu bir oyun grubudur. Çocuklar oturumlara ebeveynleriyle gelir.</p></details>
+      <details class="bel"><summary>Hangi yaştaki çocukları kabul ediyorsunuz?<i class="ph-bold ph-plus"></i></summary><p>12 ile 60 ay arası çocukları kabul ediyoruz. Çocuklar 18–24, 24–36, 30–42, 36–48 ve 42–60 ay gibi yakın yaş gruplarında oturumlara katılır.</p></details>
+      <details class="bel"><summary>Oturum boyunca ben de içeride mi kalıyorum?<i class="ph-bold ph-plus"></i></summary><p>Evet. Penguen ebeveyn katılımlı bir oyun grubudur. Size ayrılan alanda oturur, çocuğunuzu oturum boyunca gözlemlersiniz.</p></details>
+      <details class="bel"><summary>Bir oturum ne kadar sürüyor, içinde neler var?<i class="ph-bold ph-plus"></i></summary><p>Bir oturum 75 dakikadır: yarım saat serbest oyun, yarım saat çocuk gelişimi uzmanıyla masa başı etkinlik ve son 15 dakika hikâye saati ya da hareketli şarkılar.</p></details>
+      <details class="bel"><summary>Bir grupta kaç çocuk oluyor?<i class="ph-bold ph-plus"></i></summary><p>Her oturuma en fazla 6 çocuk alıyoruz. Böylece her çocuğa yeterince zaman ayrılır.</p></details>
+      <details class="bel"><summary>Haftada kaç gün gelmek zorundayız?<i class="ph-bold ph-plus"></i></summary><p>Zorunlu bir gün sayısı yok. Haftada kaç gün getirmek istediğinize siz karar verirsiniz. Oturumlar Salı'dan Cumartesi'ye yapılır.</p></details>
+      <details class="bel"><summary>Ücretler ne kadar?<i class="ph-bold ph-plus"></i></summary><p>Ücret, seçtiğiniz haftalık gün sayısına göre değişir. Güncel fiyat ve uygun saatler için <a href="tel:+905058032213">0505 803 22 13</a> numarasından bize ulaşabilirsiniz.</p></details>
+      <details class="bel"><summary>Nasıl kayıt olabilirim?<i class="ph-bold ph-plus"></i></summary><p>Telefonla ya da WhatsApp'tan yazarak ön kayıt yaptırabilirsiniz. Çocuğunuzun yaşına uygun grubu ve saati birlikte belirleriz.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="iletisim" id="iletisim" style="padding-top:0">
+  <div class="kap">
+    <div class="son bel">
+      <div class="ic">
+        <span class="etiket"><i class="ph-fill ph-hand-waving"></i>Tanışalım</span>
+        <h2>Çocuğunuza uygun grubu birlikte bulalım</h2>
+        <p>Kontenjanlar her oturumda 6 çocukla sınırlı. Arayın ya da WhatsApp'tan yazın, size uygun gün ve saati anlatalım.</p>
+        <div class="dugmeler">
+          <a class="dugme d-ana" href="tel:+905058032213"><i class="ph-bold ph-phone-call"></i>Hemen arayın</a>
+          <a class="dugme d-yesil" href="https://wa.me/message/BDGEB7E56Q37J1" target="_blank" rel="noopener"><i class="ph-bold ph-whatsapp-logo"></i>WhatsApp</a>
+          <a class="dugme d-ikinci" href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener"><i class="ph-bold ph-instagram-logo"></i>Instagram</a>
+        </div>
+        <div class="adres">
+          <div><i class="ph-fill ph-map-pin"></i><span>Cumhuriyet Mah. 14059. Sk. No: 3B<br>46050 Onikişubat / Kahramanmaraş</span></div>
+          <div><i class="ph-fill ph-phone"></i><a href="tel:+905058032213">0505 803 22 13</a></div>
+          <div><i class="ph-fill ph-calendar-dots"></i><span>Oturumlar Salı'dan Cumartesi'ye</span></div>
+        </div>
+        <div class="tabela"><img src="img/tabela.png" alt="Penguen tabelası: turuncu el ele tutuşan iki çocuk ve PENGUEN yazısı" width="590" height="327" loading="lazy"><span>Geldiğinizde kapıda bu tabelayı göreceksiniz.</span></div>
+      </div>
+      <div class="harita">
+        <iframe title="Penguen Gelişimsel Oyun Grubu haritada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Penguen+Geli%C5%9Fimsel+Oyun+Grubu,+Onik%C4%B1%C5%9Fubat,+Kahramanmara%C5%9F&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap"><img class="alt-logo" src="img/logo.png" alt="Penguen Gelişimsel Oyun Grubu logosu" width="429" height="180" loading="lazy">© <span id="yil">2026</span> Penguen Gelişimsel Oyun Grubu · Onikişubat, Kahramanmaraş · <a href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener">@penguengelisimseloyun</a></div>
+</footer>
+
+<nav class="alt-cubuk" aria-label="Hızlı iletişim">
+  <a class="ara" href="tel:+905058032213"><i class="ph-bold ph-phone"></i>Ara</a>
+  <a class="wp" href="https://wa.me/message/BDGEB7E56Q37J1" target="_blank" rel="noopener"><i class="ph-bold ph-whatsapp-logo"></i>WhatsApp</a>
+  <a href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener"><i class="ph-bold ph-instagram-logo"></i>Instagram</a>
+</nav>
+
+<script>
+document.getElementById('yil').textContent = new Date().getFullYear();
+
+// mobil menü
+const govde = document.body, mb = document.getElementById('mb'), panel = document.getElementById('panel');
+function menu(ac){
+  govde.classList.toggle('acik', ac);
+  mb.setAttribute('aria-expanded', ac); mb.setAttribute('aria-label', ac ? 'Menüyü kapat' : 'Menüyü aç');
+  panel.setAttribute('aria-hidden', !ac);
+  panel.querySelectorAll('a').forEach((a,i)=>{ a.style.transitionDelay = ac ? Math.min(i*60,400)+'ms' : '0ms'; });
+  document.documentElement.style.overflow = ac ? 'hidden' : '';
+}
+mb.addEventListener('click', ()=>menu(!govde.classList.contains('acik')));
+panel.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>menu(false)));
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') menu(false); });
+
+// tanıtım filmi: penguen konuşur, sahneler ses süresine göre ilerler
+(function(){
+  const cerceve = document.getElementById('sahne'), kap = cerceve.parentElement, ses = document.getElementById('ses');
+  const sahneler = [...cerceve.querySelectorAll('.sc')], altyazi = document.getElementById('altyazi');
+  const ilerleme = document.getElementById('ilerleme'), dugme = document.getElementById('oynat'), yazi = document.getElementById('oynat-yazi');
+  const agiz = document.getElementById('agiz'), altgaga = document.getElementById('altgaga'), gozler = document.getElementById('gozler');
+  // ekranda görünen alt yazı / seslendirmede okunan metin (süre hesabı için)
+  const parcalar = [
+    ['Merhaba, ben Penguen.', 'Merhaba, ben Penguen.'],
+    ["Kahramanmaraş'ta 12–60 ay arası çocuklar için ebeveyn katılımlı bir oyun grubuyuz.", "Kahramanmaraş'ta, on iki ile altmış ay arası çocuklar için, ebeveyn katılımlı bir oyun grubuyuz."],
+    ['Her oturum 75 dakika sürüyor.', 'Her oturum yetmiş beş dakika sürüyor.'],
+    ['Önce yarım saat serbest oyun, sonra uzmanımızla yarım saat masa başı etkinlik, en sonunda hikâye ve şarkı zamanı.', 'Önce yarım saat serbest oyun... sonra çocuk gelişimi uzmanımızla yarım saat masa başı etkinlik... en sonunda da hikâye ve şarkı zamanı.'],
+    ['Siz de size ayrılan alanda oturup çocuğunuzun her anını izliyorsunuz.', 'Siz de size ayrılan alanda oturup, çocuğunuzun her anını izliyorsunuz.'],
+    ['Her grupta en fazla 6 çocuk var.', 'Her grupta en fazla altı çocuk var.'],
+    ['Kreş değiliz; oyunla öğrenen, arkadaş edinen mutlu çocuklar için buradayız.', 'Kreş değiliz; oyunla öğrenen, arkadaş edinen mutlu çocuklar için buradayız.'],
+    ['Arayın, tanışalım.', 'Arayın, tanışalım.']
+  ];
+  let toplam = 30, sinirlar = [], demo = false, oynuyor = false, t0 = 0, analiz = null, tampon = null, simdiki = -1;
+  function zamanla(){
+    const w = parcalar.map(p => p[1].length + 12), s = w.reduce((a,b)=>a+b,0);
+    let acc = .2; const alan = toplam - .5;
+    sinirlar = w.map(x => { const b = acc; acc += x / s * alan; return [b, acc]; });
+  }
+  zamanla();
+  ses.addEventListener('loadedmetadata', ()=>{ if (isFinite(ses.duration)) { toplam = ses.duration; zamanla(); } });
+  ses.addEventListener('error', ()=>{ demo = true; });
+  function goster(i){
+    if (i === simdiki) return; simdiki = i;
+    sahneler.forEach((s,k)=>s.classList.toggle('on', k === i));
+    altyazi.textContent = parcalar[i][0];
+    kap.classList.toggle('el-salla', i === 0 || i === parcalar.length - 1);
+  }
+  (function kirp(){ gozler.style.transform = 'scaleY(.1)'; setTimeout(()=>gozler.style.transform='', 130); setTimeout(kirp, 2400 + Math.random()*2400); })();
+  function kare(){
+    if (!oynuyor) return;
+    const t = demo ? (performance.now() - t0) / 1000 : ses.currentTime;
+    let i = sinirlar.findIndex(b => t < b[1]); if (i < 0) i = parcalar.length - 1;
+    goster(i);
+    ilerleme.style.width = Math.min(100, t / toplam * 100) + '%';
+    let s = 0;
+    if (analiz) { analiz.getByteFrequencyData(tampon); let top = 0; for (let k = 2; k < 40; k++) top += tampon[k]; s = Math.min(1, top / 38 / 105); }
+    else if (t < toplam - .4) s = Math.max(0, .4 + .4 * Math.sin(t * 21) * Math.sin(t * 6.7));
+    agiz.setAttribute('ry', (.5 + s * 6).toFixed(1));
+    altgaga.setAttribute('transform', `translate(0 ${(s * 6).toFixed(1)})`);
+    if (t >= toplam) { dur(true); return; }
+    requestAnimationFrame(kare);
+  }
+  function dur(bitti){
+    oynuyor = false; cerceve.classList.remove('oynuyor'); kap.classList.remove('oynuyor-m','el-salla');
+    agiz.setAttribute('ry', '.5'); altgaga.removeAttribute('transform');
+    yazi.textContent = bitti ? 'Tekrar izle' : 'Devam et';
+    if (bitti) { ses.currentTime = 0; simdiki = -1; }
+  }
+  async function basla(){
+    if (!demo) {
+      try {
+        if (!analiz) {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const kaynak = ctx.createMediaElementSource(ses);
+          analiz = ctx.createAnalyser(); analiz.fftSize = 256; tampon = new Uint8Array(analiz.frequencyBinCount);
+          kaynak.connect(analiz); analiz.connect(ctx.destination);
+          if (ctx.state === 'suspended') await ctx.resume();
+        }
+        await ses.play();
+      } catch (_) { demo = true; analiz = null; }
+    }
+    if (demo) t0 = performance.now() - (simdiki > 0 ? sinirlar[simdiki][0] * 1000 : 0);
+    oynuyor = true; cerceve.classList.add('oynuyor'); kap.classList.add('oynuyor-m'); requestAnimationFrame(kare);
+  }
+  dugme.addEventListener('click', basla);
+  cerceve.addEventListener('click', e => { if (oynuyor && !e.target.closest('a, .oynat')) { ses.pause(); dur(false); } });
+})();
+
+// kaydırınca belirme
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('gorundu'); io.unobserve(e.target);} }), {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.bel').forEach((el,i)=>{ el.style.transitionDelay = ((i%3)*80)+'ms'; io.observe(el); });
+
+// slogan: kelime kelime yanar
+const s = document.getElementById('slogan');
+const renkli = s.querySelector('[data-renk]').textContent;
+const parcalar = s.textContent.split(/\s+/);
+const renkKelimeler = renkli.split(/\s+/);
+s.innerHTML = parcalar.map(w=>`<span class="k${renkKelimeler.includes(w)?' renk':''}">${w}</span>`).join(' ');
+const kelimeler = [...s.querySelectorAll('.k')];
+let bekliyor = false;
+function yak(){
+  bekliyor = false;
+  const cizgi = innerHeight * 0.7;
+  kelimeler.forEach(k=>{ k.classList.toggle('on', k.getBoundingClientRect().top < cizgi); });
+}
+addEventListener('scroll', ()=>{ if(!bekliyor){ bekliyor = true; requestAnimationFrame(yak); } }, {passive:true});
+yak();
+
+// menüde aktif bölüm
+const linkler = [...document.querySelectorAll('.menu nav a')];
+const bolumler = linkler.map(a=>document.querySelector(a.getAttribute('href')));
+const io2 = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ linkler.forEach(a=>a.classList.toggle('aktif', a.getAttribute('href')==='#'+e.target.id)); }
+}), {rootMargin:'-45% 0px -50% 0px'});
+bolumler.forEach(b=>b && io2.observe(b));
+</script>
+</body>
+</html>

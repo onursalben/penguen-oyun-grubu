@@ -1,0 +1,9 @@
+# Sadece yayınlanacak dosyalar (beyaz liste). Ham fotoğraflar (foto/), araçlar ve notlar GİTMEZ.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/tanitim.mp3
+!/robots.txt
+!/sitemap.xml
+!/img/
