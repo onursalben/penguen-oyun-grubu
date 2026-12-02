@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://penguenoyundunyasi.com/sitemap.xml
+Sitemap: https://penguenoyungrubu.com/sitemap.xml
