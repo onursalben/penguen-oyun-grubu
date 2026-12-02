@@ -313,13 +313,32 @@ footer .alt-logo{width:220px;height:auto;margin:0 auto 16px}
 .galeri{background:var(--murekkep);color:#D7DEEE}
 .galeri .bas h2{color:#fff}
 .galeri .etiket{background:var(--gunes)}
-.kolaj{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px;margin-top:48px}
-.kolaj figure{border-radius:var(--r-xl);overflow:hidden;border:3px solid #fff;position:relative}
+.kolaj{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;grid-auto-flow:dense;gap:16px;margin-top:48px}
+.kolaj figure{margin:0;border-radius:var(--r-xl);overflow:hidden;border:3px solid #fff;position:relative}
+.kolaj button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.kolaj button:focus-visible{outline:3px solid var(--gunes);outline-offset:-3px}
 .kolaj img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--egri)}
 .kolaj figure:hover img{transform:scale(1.04)}
-.kolaj figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--murekkep);font-weight:700;font-size:12px;line-height:16px;padding:4px 12px;border-radius:999px}
-.kolaj .f1{grid-column:span 2;grid-row:span 2}
-.kolaj .f4{grid-row:span 2}
+.kolaj figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--murekkep);font-weight:700;font-size:12px;line-height:16px;padding:4px 12px;border-radius:999px;pointer-events:none}
+.kolaj .buyuk{grid-column:span 2;grid-row:span 2}
+.kolaj .uzun{grid-row:span 2}
+.kolaj .yatay{grid-column:span 2}
+.kolaj .yatay img{object-position:var(--konum,center)}
+.kolaj.kapali .fazla{display:none}
+.galeri-alt{display:flex;justify-content:center;margin-top:24px}
+.tumu{background:transparent;color:#fff;border-color:#fff;box-shadow:0 4px 0 #fff}
+.tumu:hover{background:rgba(255,255,255,.08)}
+.isik{margin:auto;border:0;padding:0;background:transparent;max-width:min(92vw,720px);width:100%;overflow:visible}
+.isik img{width:auto;max-width:100%;margin:0 auto}
+.isik::backdrop{background:rgba(16,24,44,.88)}
+.isik figure{margin:0;position:relative}
+.isik img{display:block;width:100%;max-height:82vh;object-fit:contain;border-radius:24px;border:3px solid #fff;background:#1C2B4B}
+.isik figcaption{text-align:center;color:#fff;font-weight:700;margin-top:12px}
+.isik .ok,.isik .kapat{position:absolute;width:48px;height:48px;border-radius:999px;border:2px solid var(--murekkep);background:#fff;color:var(--murekkep);font-size:24px;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 0 var(--murekkep)}
+.isik .kapat{top:-16px;right:-16px}
+.isik .ok{top:calc(50% - 40px)}
+.isik .geri{left:-24px}.isik .ileri{right:-24px}
+@media (max-width:640px){.isik .geri{left:8px}.isik .ileri{right:8px}.isik .kapat{right:8px;top:8px}}
 .yorum{margin-top:48px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;background:#26375C;border-radius:var(--r-xl);padding:32px}
 .yorum blockquote{font-family:"Baloo 2";font-size:24px;line-height:32px;color:#fff;font-weight:600}
 .yorum cite{display:block;margin-top:8px;font-style:normal;font-size:14px;line-height:20px}
@@ -614,6 +633,9 @@ footer a{font-weight:700}
       <div class="kz bel"><div class="ikon" style="background:var(--nane)"><i class="ph-bold ph-chat-circle-dots"></i></div><h3>Dil ve iletişim</h3><p>Hikâye saati ve şarkılarla kelime dağarcığı genişler, kendini ifade etme cesareti artar.</p></div>
       <div class="kz bel"><div class="ikon" style="background:var(--lila)"><i class="ph-bold ph-paint-brush"></i></div><h3>Yaratıcılık ve hayal gücü</h3><p>Tasarım, boyama ve rol oyunları ile çocuk kendi fikrini üretir.</p></div>
       <div class="kz bel"><div class="ikon" style="background:var(--gok)"><i class="ph-bold ph-person-simple-run"></i></div><h3>Hareket ve denge</h3><p>Trambolin, denge tahtası ve hareketli şarkılarla büyük kaslar ve koordinasyon.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--gunes)"><i class="ph-bold ph-puzzle-piece"></i></div><h3>Problem çözme becerisi</h3><p>Yapboz, bloklar ve dene-gör oyunlarıyla çocuk "nasıl yaparım?" diye düşünür, kendi çözümünü bulur.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--mercan)"><i class="ph-bold ph-hand-heart"></i></div><h3>Ebeveynden sağlıklı ayrışma</h3><p>Siz aynı odadasınız, çocuk masada uzmanla. Güvende hissederek adım adım kendi başına oynamayı öğrenir.</p></div>
+      <div class="kz bel"><div class="ikon" style="background:var(--turuncu)"><i class="ph-bold ph-users-three"></i></div><h3>Grup içinde organize olma</h3><p>Sırayla oynamak, birlikte toplamak, aynı anda başlayıp bitirmek. Küçük kurallarla grup düzenine uyum.</p></div>
     </div>
   </div>
 </section>
@@ -703,19 +725,37 @@ footer a{font-weight:700}
 </section>
 
 <!-- GALERİ -->
-<section class="galeri">
+<section class="galeri" id="galeri">
   <div class="kap">
     <div class="bas bel">
-      <span class="etiket"><i class="ph-fill ph-camera"></i>Penguen'den kareler</span>
+      <span class="etiket"><i class="ph-fill ph-camera"></i>Fotoğraf galerisi</span>
       <h2>75 dakikadan kesitler</h2>
       <p>Aydınlık, temiz ve rengarenk bir oyun alanı. Daha fazlası her hafta Instagram'da.</p>
     </div>
-    <div class="kolaj">
-      <figure class="f1 bel"><img src="img/masa-basi.jpg" alt="Uzman eşliğinde masa başında tahta bloklar ve köpükle duyusal etkinlik" loading="lazy" width="900" height="1200"><figcaption>Masa başı etkinlik</figcaption></figure>
-      <figure class="bel"><img src="img/makas-calismasi.jpg" alt="Oyun hamuru ve makas çalışması" loading="lazy" width="900" height="1200"><figcaption>El becerisi</figcaption></figure>
-      <figure class="f4 bel"><img src="img/boyama.jpg" alt="Boyama yapan çocuk" loading="lazy" width="900" height="1200"><figcaption>Tasarım haftası</figcaption></figure>
-      <figure class="bel"><img src="img/serbest-oyun.jpg" alt="Serbest oyun zamanı" loading="lazy" width="900" height="1200"><figcaption>Serbest oyun</figcaption></figure>
+    <div class="kolaj kapali" id="kolaj">
+      <figure class="bel buyuk"><button type="button" aria-label="Büyüt: Oyun odamız"><img src="img/oyun-odasi.jpg" alt="Penguen oyun odası: oyun çadırı, trambolin ve masa başında etkinlik yapan çocuklar" loading="lazy" width="900" height="1200"></button><figcaption>Oyun odamız</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: Işıklı masa"><img src="img/g-isikli-masa.jpg" alt="Çocuklar ışıklı mavi masada folyo toplarıyla oynuyor" loading="lazy" width="900" height="1200"></button><figcaption>Işıklı masa</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: El becerisi"><img src="img/makas-calismasi.jpg" alt="Oyun hamuru ve makas çalışması" loading="lazy" width="900" height="1200"></button><figcaption>El becerisi</figcaption></figure>
+      <figure class="bel uzun"><button type="button" aria-label="Büyüt: Tasarım haftası"><img src="img/boyama.jpg" alt="Önlüklü çocuk dondurma çubuğundan çerçeve boyuyor" loading="lazy" width="900" height="1200"></button><figcaption>Tasarım haftası</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: İnce motor"><img src="img/g-boncuk.jpg" alt="Çocuk tahta çubuklarla folyo toplarını kaba taşıyor" loading="lazy" width="900" height="1200"></button><figcaption>İnce motor</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: Masa başı etkinlik"><img src="img/masa-basi.jpg" alt="Uzman eşliğinde masa başında tahta bloklar ve köpükle duyusal etkinlik" loading="lazy" width="900" height="1200"></button><figcaption>Masa başı etkinlik</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: Süngerle baskı"><img src="img/g-baski.jpg" alt="Önlüklü çocuk süngerle kâğıda yeşil desenler basıyor" loading="lazy" width="900" height="1200"></button><figcaption>Süngerle baskı</figcaption></figure>
+      <figure class="bel"><button type="button" aria-label="Büyüt: Müzik köşesi"><img src="img/g-muzik.jpg" alt="Çocuk kırmızı oyuncak piyanonun yanında oyuncak bebeklerle oynuyor" loading="lazy" width="900" height="1200"></button><figcaption>Müzik köşesi</figcaption></figure>
+      <figure class="bel buyuk fazla"><button type="button" aria-label="Büyüt: Meslekler haftası"><img src="img/su-oyunu.jpg" alt="Çocuklar su dolu masada oyuncak araçları yıkıyor" loading="lazy" width="900" height="1200"></button><figcaption>Meslekler haftası</figcaption></figure>
+      <figure class="bel fazla"><button type="button" aria-label="Büyüt: Manyetik bloklar"><img src="img/g-bloklar.jpg" alt="Çocuk renkli manyetik blokların başında oyuncak hayvanla oynuyor" loading="lazy" width="900" height="1200"></button><figcaption>Manyetik bloklar</figcaption></figure>
+      <figure class="bel uzun fazla"><button type="button" aria-label="Büyüt: Evcilik oyunu"><img src="img/g-ogretmen.jpg" alt="Uzman eşliğinde oyuncak mutfakta evcilik oynayan çocuklar" loading="lazy" width="900" height="1200"></button><figcaption>Evcilik oyunu</figcaption></figure>
+      <figure class="bel fazla"><button type="button" aria-label="Büyüt: Serbest oyun"><img src="img/serbest-oyun.jpg" alt="Oyun minderinde birlikte oynayan çocuklar" loading="lazy" width="900" height="1200"></button><figcaption>Serbest oyun</figcaption></figure>
+      <figure class="bel yatay fazla" style="--konum:center 22%"><button type="button" aria-label="Büyüt: Meyve molası"><img src="img/g-meyve.jpg" alt="Çocuk masada elma dilimi yiyor" loading="lazy" width="900" height="1200"></button><figcaption>Meyve molası</figcaption></figure>
+      <figure class="bel yatay fazla" style="--konum:center 45%"><button type="button" aria-label="Büyüt: Oyun hamuru"><img src="img/g-hamur.jpg" alt="Çocuk oyun hamurundan uzun şeritler yapıyor" loading="lazy" width="900" height="1200"></button><figcaption>Oyun hamuru</figcaption></figure>
     </div>
+    <div class="galeri-alt"><button type="button" class="dugme tumu" id="tumu" aria-controls="kolaj" aria-expanded="false"><i class="ph-bold ph-images"></i>Tüm fotoğrafları gör (14)</button></div>
+    <dialog class="isik" id="isik" aria-label="Fotoğraf">
+      <figure><img alt=""><figcaption></figcaption>
+        <button type="button" class="kapat" aria-label="Kapat"><i class="ph-bold ph-x"></i></button>
+        <button type="button" class="ok geri" aria-label="Önceki fotoğraf"><i class="ph-bold ph-caret-left"></i></button>
+        <button type="button" class="ok ileri" aria-label="Sonraki fotoğraf"><i class="ph-bold ph-caret-right"></i></button>
+      </figure>
+    </dialog>
     <div class="yorum bel">
       <div>
         <blockquote>“Hocamız sizi gerçekten çok seviyoruz, elinizden geleni yapıyorsunuz.”</blockquote>
@@ -906,6 +946,25 @@ const io2 = new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){ linkler.forEach(a=>a.classList.toggle('aktif', a.getAttribute('href')==='#'+e.target.id)); }
 }), {rootMargin:'-45% 0px -50% 0px'});
 bolumler.forEach(b=>b && io2.observe(b));
+</script>
+<script>
+(function(){
+  const kolaj=document.getElementById('kolaj'), tumu=document.getElementById('tumu'), isik=document.getElementById('isik');
+  const res=isik.querySelector('img'), yazi=isik.querySelector('figcaption');
+  const ogeler=[...kolaj.querySelectorAll('figure')]; let n=0;
+  tumu.addEventListener('click',()=>{ const acik=kolaj.classList.toggle('kapali')===false; tumu.setAttribute('aria-expanded',acik);
+    tumu.lastChild.textContent=acik?'Daha az göster':'Tüm fotoğrafları gör ('+ogeler.length+')';
+    if(acik) kolaj.querySelectorAll('.fazla').forEach(f=>f.classList.add('gorundu')); else document.getElementById('galeri').scrollIntoView({behavior:'smooth'}); });
+  function goster(i){ n=(i+ogeler.length)%ogeler.length; const im=ogeler[n].querySelector('img'); res.src=im.src; res.alt=im.alt; yazi.textContent=ogeler[n].querySelector('figcaption').textContent; }
+  ogeler.forEach((f,i)=>f.querySelector('button').addEventListener('click',()=>{ goster(i); isik.showModal(); }));
+  isik.querySelector('.kapat').addEventListener('click',()=>isik.close());
+  isik.querySelector('.geri').addEventListener('click',()=>goster(n-1));
+  isik.querySelector('.ileri').addEventListener('click',()=>goster(n+1));
+  isik.addEventListener('click',e=>{ if(e.target===isik) isik.close(); });
+  isik.addEventListener('keydown',e=>{ if(e.key==='ArrowLeft') goster(n-1); if(e.key==='ArrowRight') goster(n+1); });
+  let x0=null; isik.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+  isik.addEventListener('touchend',e=>{ if(x0===null) return; const d=e.changedTouches[0].clientX-x0; if(Math.abs(d)>40) goster(n+(d<0?1:-1)); x0=null; });
+})();
 </script>
 </body>
 </html>
