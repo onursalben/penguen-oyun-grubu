@@ -444,6 +444,13 @@ footer a{font-weight:700}
   .slogan .k{opacity:1}
   .cubuk div{transform:none}
 }
+.rh-kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.rh{display:flex;flex-direction:column;background:var(--kar);border:3px solid var(--murekkep);border-radius:var(--r-xl);overflow:hidden;text-decoration:none;box-shadow:0 4px 0 var(--murekkep);transition:transform .3s var(--egri)}
+.rh:hover{transform:translateY(-4px)}
+.rh img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.rh span{padding:16px 20px 20px;font-size:15px;line-height:22px}
+.rh b{display:block;font-family:"Baloo 2";font-size:21px;line-height:26px;color:var(--murekkep);margin-bottom:6px}
+@media (max-width:860px){.rh-kartlar{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -783,6 +790,23 @@ footer a{font-weight:700}
   </div>
 </section>
 
+<!-- REHBER -->
+<section class="rehber" id="rehber" style="padding-bottom:0">
+  <div class="kap">
+    <div class="bas ortala bel">
+      <span class="etiket"><i class="ph-fill ph-book-open-text"></i>Rehber</span>
+      <h2>Aileler için kısa yazılar</h2>
+      <p>Oyun grubu, kreşe geçiş ve 1-5 yaş çocuklarla oyun üzerine.</p>
+    </div>
+    <div class="rh-kartlar">
+      <a class="rh bel" href="/rehber/oyun-grubu-nedir/"><img src="img/oyun-odasi.jpg" alt="" width="900" height="1200" loading="lazy"><span><b>Oyun grubu nedir? Kreşten farkı ne?</b>Kreşten farkı, hangi yaşta başlandığı ve bir oturumun nasıl geçtiği.</span></a>
+      <a class="rh bel" href="/rehber/kres-icin-erken-mi/"><img src="img/serbest-oyun.jpg" alt="" width="900" height="1200" loading="lazy"><span><b>Çocuğum kreş için erken mi?</b>1,5-3 yaşta hazır olduğunu gösteren işaretler ve ayrılık kaygısı.</span></a>
+      <a class="rh bel" href="/rehber/evde-cocuk-etkinlikleri/"><img src="img/g-hamur.jpg" alt="" width="900" height="1200" loading="lazy"><span><b>Evde yapılacak 12 kolay etkinlik</b>1-3 yaş için malzemesi evde olan oyun fikirleri.</span></a>
+    </div>
+    <p class="ortala" style="margin-top:24px"><a class="dugme d-ikinci" href="/rehber/">Tüm yazılar</a></p>
+  </div>
+</section>
+
 <!-- SSS -->
 <section id="sss">
   <div class="kap">
@@ -834,7 +858,7 @@ footer a{font-weight:700}
 </main>
 
 <footer>
-  <div class="kap"><img class="alt-logo" src="img/logo.png" alt="Penguen Gelişimsel Oyun Grubu logosu" width="429" height="180" loading="lazy">© <span id="yil">2026</span> Penguen Gelişimsel Oyun Grubu · Onikişubat, Kahramanmaraş · <a href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener">@penguengelisimseloyun</a></div>
+  <div class="kap"><img class="alt-logo" src="img/logo.png" alt="Penguen Gelişimsel Oyun Grubu logosu" width="429" height="180" loading="lazy">© <span id="yil">2026</span> Penguen Gelişimsel Oyun Grubu · Onikişubat, Kahramanmaraş · <a href="/rehber/">Rehber</a> · <a href="https://www.instagram.com/penguengelisimseloyun/" target="_blank" rel="noopener">@penguengelisimseloyun</a></div>
 </footer>
 
 <nav class="alt-cubuk" aria-label="Hızlı iletişim">
